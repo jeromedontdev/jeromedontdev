@@ -45,6 +45,7 @@ My core toolkit is **PowerShell, Azure CLI, Python, Infrastructure as Code, and 
 <br><sub>ESP32-S3 AMOLED · LVGL · persistent virtual pet · web flasher and simulator</sub>
 </td>
 </tr>
+<tr></tr>
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/jeromedontdev/wol-esp32-s3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jeromedontdev&repo=wol-esp32-s3&theme=tokyonight&hide_border=true" alt="LAN Tortoise repository card" width="100%"></a>
@@ -55,6 +56,7 @@ My core toolkit is **PowerShell, Azure CLI, Python, Infrastructure as Code, and 
 <br><sub>ESP32 aquarium game · fish genetics · story adventures · 18 mini-games</sub>
 </td>
 </tr>
+<tr></tr>
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/jeromedontdev/waveshare154_ereader"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jeromedontdev&repo=waveshare154_ereader&theme=tokyonight&hide_border=true" alt="Waveshare ePaper reader repository card" width="100%"></a>
